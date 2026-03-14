@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>DOM Project </title>
+
+       <style>
+       body{
+        font-family:Arial;
+
+
+       }
+       
+         .subscribe-button {
+            border :none ;
+            background-color : black;
+            color : white;
+            padding-top :10px;
+           padding-bottom :10px;
+           padding-right :15px;
+           padding-left :15px;
+           font-weight:bold;
+           border-radius:50px;
+           cursor:pointer;
+           margin-bottom:30px;
+          
+         }
+         .is-subscribed {
+            background-color:rgb(243, 238, 238);
+            color :black;
+         }
+         .cost-input {
+          font-size :15px;
+          padding :10px;
+         }
+         .calculate-button{
+         background-color:green;
+         color :white;
+         border :none;
+         font-size:15px;
+         padding:12px 15px;
+         cursor : pointer;
+
+         }
+
+       </style>
+    </head>
+    <body>
+
+        <p> YOUTUBE  subscribe Button</p>
+        <button onclick =" subscribe()
+         "
+       class="js_subscribe_button subscribe-button"
+         
+        
+        
+        >subscribe</button>
+        
+        <p>Amazon Shipping Calculator</p>
+        <input placeholder="cost of order" class="js-cost-input cost-input" onkeydown="
+        if(event.key=== 'Enter'){
+             calculatetotal()
+
+        }
+        
+        "> 
+        <button onclick="calculatetotal();" class ='calculate-button'>calculate</button>
+         <p class="js-total-cost"></p>
+    <script>
+        function calculatetotal(){
+            const variable = document.querySelector('.js-cost-input');
+             let cost =Number(variable.value);
+             if (cost < 40){
+                cost =cost + 10;
+
+             }
+             document.querySelector('.js-total-cost').innerHTML = `$${cost}`;
+
+        }
+        function subscribe()
+        {
+            const subscribe_but =document.querySelector('.js_subscribe_button');
+          if(subscribe_but.innerHTML === 'subscribe'){
+             subscribe_but.innerHTML ='subscribed';
+             subscribe_but.classList.add('is-subscribed');
+         }
+        else {
+            subscribe_but.innerHTML ='subscribe';
+            subscribe_but.classList.remove('is-subscribed');
+
+
+        }
+        }
+      
+
+
+
+    </script>
+    </body>
+</html>

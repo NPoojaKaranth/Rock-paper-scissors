@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <title> Guess number
+         </title>
+    </head>
+    <body>
+        <h2> Guess a number </h2>
+        <p> b/n 1 to 10 </p>
+
+        <button onclick=" playGame(1)">1 </button>
+        <button onclick="playGame(2)">2 </button>
+        <button onclick="playGame(3)">3 </button>
+        <button onclick="playGame(4)">4</button>
+        <button onclick="playGame(5)">5 </button>
+        <button onclick="playGame(6)">6 </button>
+        <button onclick="playGame(7)">7 </button>
+        <button onclick="playGame(8)">8 </button>
+        <button onclick="playGame(9)">9 </button>
+        <button onclick="playGame(10)">10 </button>
+    
+    <script>
+
+      function playGame(userGuess){
+      const num =Math.floor(Math.random()*10 +1) 
+      let result = '';
+
+
+      if (userGuess === num ) {
+         result = 'correct ';
+
+ 
+
+      }
+
+      else if( userGuess > num )
+
+      {
+
+        result ='high';
+
+      }
+
+
+      else if (userGuess < num){
+      result ='low';}
+
+      alert(` you guessed ${userGuess}. computer picked ${num},${result}`);
+
+      } 
+
+    </script>
+    </body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+    <input placeholder='name'class='enter_name' onkeydown="
+        if(event.key === 'Enter'){
+           fun();
+
+        }
+        
+        ">
+    <button onclick="fun()">submit</button>
+    <p class="output"></p>
+       
+<script>
+
+    function fun(){
+    let name = document.querySelector('.enter_name');
+      document.querySelector('.output').innerHTML =`Name : ${name.value}`;
+    }
+    </script>
+    </body>
+</html>

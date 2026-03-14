@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <input placeholder="Type something" class="typer" onkeyup="fun()">
+        <p class="write"></p>
+    <script>
+        function fun()
+        {
+            let val1 = document.querySelector('.typer');
+            document.querySelector('.write').innerHTML=val1.value;
+
+        }
+
+       
+
+
+    </script>
+    </body>
+</html>
